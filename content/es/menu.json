@@ -68,6 +68,13 @@
           ]
         },
         {
+          "title": "Navidad 2026",
+          "link": "/es/menu-navidad-2026",
+          "class": "",
+          "btn_class": "",
+          "position": "navbar"
+        },
+        {
           "title": "Localización",
           "link": "/es#localizacion",
           "class": "",

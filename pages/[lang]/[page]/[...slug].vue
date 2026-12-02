@@ -170,7 +170,8 @@
   const lang = langParam ? langParam : (config.public.defaultLocale as string);
   const page = route.params.page;
   const slug = Array.isArray(route.params.slug) ? route.params.slug.join('/') : '';
-  const { data: sectionsCustomers } = await sectionDataCustomer(lang);
+  const { data: sectionsCustomers } =
+    route.path === '/es/clientes' ? await sectionDataCustomer(lang) : { data: null };
 
   const { data: company } = await companyData(lang);
   const path = `${lang}/${page}/${slug}`;
@@ -241,8 +242,7 @@
     title: title,
     meta: [
       {
-        hid: title,
-        name: title,
+        name: 'description',
         content: description,
       },
       { property: 'og:site_name', content: config.public.appName },

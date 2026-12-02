@@ -85,7 +85,7 @@
 
   const currentDate = new Date().getFullYear();
 
-  const menuItems = menuItemsData.value ? menuItemsData.value : [];
+  const menuItems = computed(() => menuItemsData.value || []);
 
   const logo = computed(() => {
     return company.value.attributes.logo;

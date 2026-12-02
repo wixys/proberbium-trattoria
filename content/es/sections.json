@@ -2,6 +2,32 @@
   "data": [
     {
       "type": "sections",
+      "id": "navidad-2026",
+      "attributes": {
+        "id": "navidad-2026",
+        "class": "christmas-promo text-center",
+        "container_class": "container px-4 px-lg-5",
+        "row_class": "row justify-content-center",
+        "col_class": "col-lg-8",
+        "title": "Una Navidad con sabor italiano",
+        "title_class": "fw-bolder mb-4",
+        "paragraph_class": "lead fw-normal mb-0",
+        "subtitle": "",
+        "description": "<p>Descubre nuestro menú de Navidad 2026: antipasto, primo piatto, secondo piatto y dolce, con bebidas y café o infusión.</p><p class=\"christmas-promo-price\"><strong>58 €</strong> por persona · IVA incluido</p><p class=\"mb-0\">Reserva de mesa: 18 € por comensal.</p><p class=\"mt-4 mb-0\"><strong>El 25 de diciembre servimos exclusivamente el menú de Navidad.</strong></p>",
+        "content": "",
+        "images": [],
+        "articles": [],
+        "call_to_action": {
+          "title": "Ver menú de Navidad 2026",
+          "icon": "bi bi-book me-2",
+          "link": "/es/menu-navidad-2026",
+          "class": "btn btn-danger",
+          "active": true
+        }
+      }
+    },
+    {
+      "type": "sections",
       "id": "sections",
       "attributes": {
         "id": "proverbium-experiencia",

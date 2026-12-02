@@ -49,5 +49,5 @@ export default defineNuxtConfig({
       ],
     },
   },
-  css: ['~/assets/css/styles.css'],
+  css: ['~/assets/css/styles.css', '~/assets/css/christmas-menu.css'],
 });

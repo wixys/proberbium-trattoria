@@ -1,0 +1,22 @@
+{
+  "data": [
+    {
+      "type": "menu",
+      "id": "menu-navidad-2026",
+      "attributes": {
+        "title": "Menú de Navidad 2026",
+        "description": "<p>Esta Navidad, celebra alrededor de nuestra mesa con los sabores de la tradición italiana.</p><p class=\"mt-4 mb-0\"><strong>El 25 de diciembre servimos exclusivamente el menú de Navidad.</strong></p>",
+        "content": "<div class=\"christmas-menu-summary\"><p class=\"christmas-menu-price\"><strong>58 €</strong><span>por persona · IVA incluido</span></p><p class=\"christmas-menu-deposit\">Reserva de mesa<br><strong>18 € por comensal</strong></p></div><ol class=\"christmas-menu-courses\"><li><h2>Antipasto</h2><p>Timbal templado de calabaza con speck (jamón ahumado) crujiente y emulsión de parmesano</p></li><li><h2>Primo Piatto</h2><p>Zuppa (sopa) de pescado a la Livornese, con rape, cabracho, mejillones, langostinos y calamares</p></li><li><h2>Secondo Piatto</h2><p>Brasato (estofado) de ternera con crema de polenta veneciana</p></li><li><h2>Dolce</h2><p>Pandoro clásico con crema al mascarpone y virutas de chocolate</p></li></ol><section class=\"christmas-menu-drinks\" aria-labelledby=\"christmas-drinks-title\"><h2 id=\"christmas-drinks-title\">Bebidas y café</h2><p>Café o infusión.<br>Agua mineral, refrescos, cerveza.</p><p><strong>Vino rosso:</strong> Nero de Troia DOC<br><strong>Vino blanco:</strong> Frascati DOC</p></section><div class=\"christmas-menu-actions\"><a href=\"https://lauyama.com/booking\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"btn btn-danger\"><i class=\"bi bi-calendar-check me-2\" aria-hidden=\"true\"></i>Reservar online<span class=\"visually-hidden\"> (se abre en una pestaña nueva)</span></a><a href=\"tel:+34916320574\" class=\"btn btn-outline-dark\"><i class=\"bi bi-telephone me-2\" aria-hidden=\"true\"></i>916 32 05 74</a><a href=\"/menus/menu-navidad-2026.pdf\" download class=\"btn btn-outline-dark\"><i class=\"bi bi-download me-2\" aria-hidden=\"true\"></i>Descargar menú de Navidad 2026<span class=\"visually-hidden\"> (PDF)</span></a></div><p class=\"christmas-menu-note\">Para consultar fechas de servicio, alergias o intolerancias y condiciones de reserva, contacta con el restaurante.</p><a href=\"/es/carta\" class=\"christmas-menu-back\">Volver a la carta</a>",
+        "container_class": "container px-3 px-lg-5 py-5 christmas-menu",
+        "row_class": "row justify-content-center",
+        "col_class": "col-lg-10 col-xl-9",
+        "wrapper_class": "christmas-menu-sheet text-center",
+        "title_class": "christmas-menu-title fw-bolder",
+        "paragraph_class": "christmas-menu-copy"
+      },
+      "links": {
+        "self": "/es/menu-navidad-2026"
+      }
+    }
+  ]
+}

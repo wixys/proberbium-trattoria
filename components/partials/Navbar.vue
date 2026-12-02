@@ -3,7 +3,7 @@
   <nav
     :class="[
       'navbar',
-      'navbar-expand-lg',
+      'navbar-expand-xl',
       'navbar-light',
       'fixed-top',
       { 'navbar-margin-top bg-white shadow': navbarMarginTop },
@@ -26,7 +26,7 @@
         <i class="bi bi-list fs-5"></i>
       </button>
       <div class="collapse navbar-collapse" id="navbarResponsive">
-        <ul class="navbar-nav ms-auto col-lg-8 justify-content-lg-center">
+        <ul class="navbar-nav ms-auto me-xl-3 justify-content-xl-center">
           <li class="nav-item" v-for="item in menuItems" :key="item.link">
             <template v-if="item.type === 'button'">
               <UiButtonsBaseButton
@@ -41,23 +41,24 @@
               <NuxtLink
                 :to="item.link"
                 :class="[
-                  'nav-link',
+                  'nav-link text-nowrap',
                   {
                     'is-active': isMenuItemActive(item.link),
                   },
                 ]"
+                @click="collapseNavbar"
                 >{{ item.title }}</NuxtLink
               >
             </template>
           </li>
         </ul>
         <div class="d-flex justify-content-end">
-          <a href="https://lauyama.com/booking" class="btn btn-outline-dark me-2 fw-bold" title="Reservar online" target="_blank"
+          <a href="https://lauyama.com/booking" class="btn btn-outline-dark me-2 fw-bold text-nowrap" title="Reservar online" target="_blank"
             ><i class="bi bi-calendar-check me-2"></i> Reserva online</a
           >
         </div>
         <div class="d-flex justify-content-end">
-          <a href="tel:916320574" class="btn btn-outline-dark fw-bold"
+          <a href="tel:916320574" class="btn btn-outline-dark fw-bold text-nowrap"
             ><i class="bi bi-telephone me-2"></i> 916 32 05 74</a
           >
         </div>
@@ -84,9 +85,9 @@
   const { data: menuItemsData } = await menuData(lang);
   const { data: company } = await companyData(lang);
 
-  const menuItems = menuItemsData.value
-    ? menuItemsData.value.filter((item) => item.position === 'navbar')
-    : [];
+  const menuItems = computed(() =>
+    (menuItemsData.value || []).filter((item) => item.position === 'navbar')
+  );
 
   const logo = computed(() => {
     return company.value.attributes.logo;
@@ -132,7 +133,14 @@
   // Collapse the navbar when a link is clicked
   const collapseNavbar = () => {
     const navbarToggler = document.querySelector('.navbar-toggler');
-    if (navbarToggler && window.getComputedStyle(navbarToggler).display !== 'none') {
+    const navbarCollapse = document.querySelector('#navbarResponsive');
+    if (!navbarToggler || window.getComputedStyle(navbarToggler).display === 'none') return;
+
+    if (navbarCollapse?.classList.contains('collapsing')) {
+      navbarCollapse.addEventListener('shown.bs.collapse', () => navbarToggler.click(), {
+        once: true,
+      });
+    } else if (navbarCollapse?.classList.contains('show')) {
       navbarToggler.click();
     }
   };
@@ -154,20 +162,6 @@
         });
       }
     }
-
-    // Collapse responsive navbar when toggler is visible
-    const navbarToggler = document.querySelector('.navbar-toggler');
-    const responsiveNavItems = [].slice.call(
-      document.querySelectorAll('#navbarResponsive .nav-link')
-    );
-
-    responsiveNavItems.map((responsiveNavItem) => {
-      responsiveNavItem.addEventListener('click', () => {
-        if (window.getComputedStyle(navbarToggler).display !== 'none') {
-          navbarToggler.click();
-        }
-      });
-    });
   });
 
   onBeforeUnmount(() => {
@@ -191,5 +185,11 @@
 
   .navbar-margin-top {
     margin-top: 59px;
+  }
+
+  @media (min-width: 992px) and (max-width: 1199.98px) {
+    #mainNav .nav-link {
+      padding: 0.75rem 0;
+    }
   }
 </style>
