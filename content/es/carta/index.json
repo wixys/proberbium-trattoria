@@ -24,6 +24,32 @@
         },
         "articles": [
           {
+            "title": "Menú de Navidad 2026",
+            "slug": "menu-navidad-2026",
+            "description": "Celebra la Navidad con un menú de tradición italiana, bebidas y café o infusión. <strong>58 € por persona, IVA incluido.</strong><br>Reserva de mesa: 18 € por comensal.",
+            "link": "/es/menu-navidad-2026",
+            "icon": "",
+            "featured": true,
+            "sort": 0,
+            "row_class": "row gx-0 mb-5 mb-lg-0 justify-content-center",
+            "images": [],
+            "images_class": "img-fluid rounded-top",
+            "images_col_class": "",
+            "article_col_class": "col-12",
+            "article_wrapper_class": "christmas-card text-center h-100",
+            "article_container_class": "d-flex h-100",
+            "article_content_class": "project-text w-100 my-auto text-center text-lg-left",
+            "article_title_class": "text-black mt-0",
+            "article_paragraph_class": "mb-0 px-3 text-dark-50",
+            "call_to_action": {
+              "title": "Ver menú de Navidad 2026",
+              "icon": "bi bi-book me-2",
+              "link": "/es/menu-navidad-2026",
+              "class": "btn btn-danger mt-4",
+              "active": true
+            }
+          },
+          {
             "title": "Suggerenze",
             "slug": "suggerenze",
             "description": "Selección especial de platos recomendados del chef.",

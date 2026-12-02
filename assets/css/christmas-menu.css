@@ -1,0 +1,135 @@
+.christmas-menu-sheet {
+  padding: clamp(1.5rem, 5vw, 4rem);
+  background: #fcf8f2;
+  border: 1px solid #e1d3c5;
+  border-top: 4px solid #a16468;
+  box-shadow: 0 12px 40px rgb(75 42 36 / 5%);
+}
+
+.christmas-menu-title {
+  margin-bottom: 1.5rem;
+  color: #713e43;
+  font-size: clamp(1.9rem, 5vw, 2.8rem);
+  line-height: 1.3;
+}
+
+.christmas-menu-copy {
+  color: #50463f;
+  font-size: 1.1rem;
+  line-height: 1.8;
+  letter-spacing: normal;
+}
+
+.christmas-menu-summary {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 1.5rem 3rem;
+  margin: 2rem 0 0;
+  padding: 1.5rem 0;
+  border-block: 1px solid #e1d3c5;
+}
+
+.christmas-menu-price,
+.christmas-menu-deposit {
+  margin: 0;
+}
+
+.christmas-menu-price strong {
+  display: block;
+  color: #713e43;
+  font-size: 2.8rem;
+  line-height: 1.2;
+}
+
+.christmas-menu-price span,
+.christmas-menu-deposit {
+  font-size: 1rem;
+}
+
+.christmas-menu-courses {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.christmas-menu-courses li {
+  padding: 2rem 0;
+  border-bottom: 1px solid #e1d3c5;
+}
+
+.christmas-menu-courses h2,
+.christmas-menu-drinks h2 {
+  margin-bottom: 0.75rem;
+  color: #713e43;
+  font-size: 1.4rem;
+}
+
+.christmas-menu-courses p {
+  max-width: 35rem;
+  margin: 0 auto;
+}
+
+.christmas-menu-drinks {
+  padding-top: 2rem;
+}
+
+.christmas-menu-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.75rem;
+  margin: 2rem 0 1.5rem;
+}
+
+.christmas-menu-actions .btn {
+  max-width: 100%;
+  padding: 1rem 1.25rem;
+  font-size: 0.8rem;
+}
+
+.christmas-menu-note {
+  max-width: 35rem;
+  margin: 0 auto 1.25rem;
+  font-size: 0.95rem;
+}
+
+.christmas-menu-back {
+  color: #713e43;
+  text-underline-offset: 0.2em;
+}
+
+.christmas-menu a:focus-visible {
+  outline: 3px solid #713e43;
+  outline-offset: 4px;
+}
+
+.christmas-promo {
+  padding: 4rem 0;
+  background: #fcf8f2;
+  border-block: 1px solid #e1d3c5;
+}
+
+.christmas-promo h2 {
+  color: #713e43;
+}
+
+.christmas-promo-price strong {
+  color: #713e43;
+  font-size: 2rem;
+}
+
+.christmas-card {
+  margin-bottom: 2rem;
+  padding: 2.5rem 1rem;
+  background: #fcf8f2;
+  border: 1px solid #e1d3c5;
+  border-top: 4px solid #a16468;
+}
+
+@media (max-width: 575.98px) {
+  .christmas-menu-actions .btn {
+    width: 100%;
+  }
+}
